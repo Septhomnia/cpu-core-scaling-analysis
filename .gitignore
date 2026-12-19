@@ -1,0 +1,61 @@
+# Operating system files
+.DS_Store
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Microsoft Office lock and temporary files
+~$*
+*.tmp
+*.bak
+*.wbk
+*.asd
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python (figure scripts, notebooks)
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Logs and local scratch
+*.log
+scratch/
+tmp/
+
+# Sensitive local configuration (never commit)
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+credentials*.json
+secrets*.json
+
+# Local-only settings files (any tool or editor)
+*.local.json
+*.local.yml
+*.local.yaml
+*.local.toml
+*.local.ini
+settings.local.*
+
+# SSH private keys without an extension
+id_rsa
+id_rsa_*
+id_ed25519
+id_ed25519_*
+id_ecdsa
+id_ecdsa_*
+id_dsa
+id_dsa_*
